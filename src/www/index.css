@@ -13,6 +13,12 @@
   right: 20px;
   z-index: 2;
 }
+#options-button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+}
 #loader {
   background-color: black;
   display: absolute;

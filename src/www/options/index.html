@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<head>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <script type="importmap">
+    {
+      "imports": {
+        "@material/web/": "https://esm.run/@material/web/"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_back" />
+  <script type="module">
+    import '@material/web/all.js';
+    import { styles as typescaleStyles } from '@material/web/typography/md-typescale-styles.js';
+
+    document.adoptedStyleSheets.push(typescaleStyles.styleSheet);
+  </script>
+  <link
+    href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="index.css" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/@mdi/font/css/materialdesignicons.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f3ae.svg"
+    type="image/svg"
+  />
+  <title>opciones</title>
+</head>
+<body>
+  <div class="fullscreen-container" id="loader">
+    <h1 style="color: white; background-color: black">cargando cacoso</h1>
+  </div>
+  <div class="header">
+    <h1 class="md-typescale-display-medium" id="sigmaboytitle">anadir juego</h1>
+  </div>
+
+  
+  <div id="please-center-div">
+    <md-filled-button id="sigma">...</md-filled-button>
+    <br>
+  <md-outlined-text-field
+    id="just-checkin"
+    label="poner 'ELIMINAR' para borrar todo"
+    placeholder="..."
+  ></md-outlined-text-field>
+  <md-filled-button id="delete">submit</md-filled-button>
+</div>
+  <md-fab label="pa tras" onclick="window.location.href = '/'" id="add-button"></md-fab>
+
+  <script type="module" src="index.js"></script>
+</body>
